@@ -1,0 +1,21 @@
+.. image:: https://eseifert.github.io/vectorgraphics2d/logo.png
+    :alt: VectorGraphics2D
+
+----
+
+**VectorGraphics2D** provides implementations of Java's ``Graphics2D`` interface and exports the graphics in various vector file formats.
+
+
+Resources
+=========
+
+| `Get VectorGraphics2D <download>`__
+| `Add VectorGraphics2D to your project <usage>`__
+
+
+Support
+=======
+
+The quickest way to get support is to use the official ``#vectorgraphics2d`` IRC channel at freenode.net.
+
+If you think there's a bug in VectorGraphics2D, or if you have a suggestion, create a new `issue </eseifert/vectorgraphics2d/issues>`__ on github.
