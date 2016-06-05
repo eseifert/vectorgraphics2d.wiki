@@ -1,13 +1,13 @@
 If you aren't using a build management system you can simply download the ``VectorGraphics2D`` JAR and add it to your project's classpath.
 
-Version 0.10
+Version 0.11
 ============
-Released on 2016-03-06
+Released on 2016-06-05
 
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| VectorGraphics2D  | `VectorGraphics2D-0.10.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.10/VectorGraphics2D-0.10.jar>`__ (89 KiB)                  |
+| VectorGraphics2D  | `VectorGraphics2D-0.10.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.11/VectorGraphics2D-0.11.jar>`__ (90 KiB)                  |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Source code       | `VectorGraphics2D-0.10-sources.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.10/VectorGraphics2D-0.10-sources.jar>`__ (90 KiB)  |
+| Source code       | `VectorGraphics2D-0.11-sources.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.11/VectorGraphics2D-0.11-sources.jar>`__ (91 KiB)  |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| API documentation | `VectorGraphics2D-0.10-javadoc.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.10/VectorGraphics2D-0.10-javadoc.jar>`__ (235 KiB) |
+| API documentation | `VectorGraphics2D-0.11-javadoc.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.11/VectorGraphics2D-0.11-javadoc.jar>`__ (236 KiB) |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
