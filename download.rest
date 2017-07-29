@@ -1,5 +1,18 @@
 If you aren't using a build management system you can simply download the ``VectorGraphics2D`` JAR and add it to your project's classpath.
 
+Version 0.12
+============
+Released on 2017-07-28
+
++-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| VectorGraphics2D  | `VectorGraphics2D-0.12.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.12/VectorGraphics2D-0.12.jar>`__ (90 KiB)                  |
++-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Source code       | `VectorGraphics2D-0.12-sources.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.12/VectorGraphics2D-0.12-sources.jar>`__ (94 KiB)  |
++-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| API documentation | `VectorGraphics2D-0.12-javadoc.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.12/VectorGraphics2D-0.12-javadoc.jar>`__ (215 KiB) |
++-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
 Version 0.11
 ============
 Released on 2016-06-05
