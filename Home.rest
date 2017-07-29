@@ -10,7 +10,8 @@ Resources
 =========
 
 | `Get VectorGraphics2D <download>`__
-| `Add VectorGraphics2D to your project <usage>`__
+| `Add VectorGraphics2D to your project <installation>`__
+| `Use VectorGraphics2D <usage>`__
 
 
 Support
