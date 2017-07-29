@@ -1,0 +1,26 @@
+A ``VectorGraphics2D`` object can be used as a replacement for a ``Graphics2D``
+object. All calls to the ``VectorGraphics2D`` instance will be recorded and can
+later be retrieved as a ``CommandSequence``:
+
+.. code:: java
+
+    Graphics2D vg2d = new VectorGraphics2D();
+    vg2d.draw(new Rectangle2D.Double(0.0, 0.0, 20.0, 20.0));
+    CommandSequence commands = vg2d.getCommands();
+
+This command sequence can then be exported to a EPS, PDF or SVG document using
+a processor for the desired file type, i.e. ``EPSProcessor`` for EPS,
+``PDFProcessor`` for PDF and ``SVGProcessor`` for SVG. Additionally, format
+specific output options can be passed to the processor when it is created.
+For example, a compression option can be passed for PDF:
+
+.. code:: java
+
+    PDFProcessor pdfProcessor = new PDFProcessor(true);
+    Document doc = pdfProcessor.getDocument(commands, PageSize.A4);
+
+Finally, the document can be written to a file:
+
+.. code:: java
+
+    doc.writeTo(new FileOutputStream("rect.pdf"));
