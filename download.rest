@@ -6,11 +6,11 @@ Version 0.13
 Released on 2017-08-08
 
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| VectorGraphics2D  | `VectorGraphics2D-0.13.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar>`__ (90 KiB)                  |
+| VectorGraphics2D  | `VectorGraphics2D-0.13.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13.jar>`__ (92 KiB)                  |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Source code       | `VectorGraphics2D-0.13-sources.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13-sources.jar>`__ (94 KiB)  |
+| Source code       | `VectorGraphics2D-0.13-sources.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13-sources.jar>`__ (99 KiB)  |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| API documentation | `VectorGraphics2D-0.13-javadoc.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13-javadoc.jar>`__ (215 KiB) |
+| API documentation | `VectorGraphics2D-0.13-javadoc.jar <https://repo1.maven.org/maven2/de/erichseifert/vectorgraphics2d/VectorGraphics2D/0.13/VectorGraphics2D-0.13-javadoc.jar>`__ (216 KiB) |
 +-------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 
