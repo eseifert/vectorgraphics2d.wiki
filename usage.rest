@@ -10,13 +10,16 @@ later be retrieved as a ``CommandSequence``:
 
 This command sequence can then be exported to a EPS, PDF or SVG document using
 a processor for the desired file type, i.e. ``EPSProcessor`` for EPS,
-``PDFProcessor`` for PDF and ``SVGProcessor`` for SVG. Additionally, format
-specific output options can be passed to the processor when it is created.
-For example, a compression option can be passed for PDF:
+``PDFProcessor`` for PDF and ``SVGProcessor`` for SVG. Format specific output
+options can be passed to the processor when it is created. For example, a
+compression option can be passed for PDF.
+
+For convenience, the ``Processors`` class can be used with the file format name
+to retrieve a processor:
 
 .. code:: java
 
-    PDFProcessor pdfProcessor = new PDFProcessor(true);
+    Processor pdfProcessor = Processors.get("pdf");
     Document doc = pdfProcessor.getDocument(commands, PageSize.A4);
 
 Finally, the document can be written to a file:
